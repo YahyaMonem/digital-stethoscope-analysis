@@ -1,0 +1,16 @@
+# Python Cache
+__pycache__/
+*.pyc
+
+# Virtual Environments (if you ever use one)
+venv/
+.env
+
+# Session Logs and Recordings
+SESS_*/
+recordings/
+*.wav
+
+# OS Files
+.DS_Store
+Thumbs.db
